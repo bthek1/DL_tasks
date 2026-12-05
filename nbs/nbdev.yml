@@ -1,14 +1,12 @@
 project:
   output-dir: _docs
-
 website:
-  title: "DL_tasks"
-  site-url: "https://bthek1.github.io/DL_tasks"
-  description: "Research into Deep Learning Models"
+  title: DL_tasks
+  site-url: https://bthek1.github.io/DL_tasks
+  description: Research into Deep Learning Models
   repo-branch: main
-  repo-url: "https://github.com/bthek1/DL_tasks"
-
+  repo-url: https://github.com/bthek1/DL_tasks
 format-links:
-  - html
-  - format: commonmark
-    text: Markdown
+- html
+- format: commonmark
+  text: Markdown
