@@ -10,7 +10,7 @@ project:
   #   2. Excluding a file by its exact path (e.g. "!Tax/01_Tax.ipynb") demotes
   #      it to a resource, and Quarto copies the raw .ipynb into _docs. Exclude
   #      by glob only; to hide a numbered notebook, rename it to p_.
-  # The .md lines exist for nbdevAuto's CHANGELOG.md, the fleet's only
+  # The .md lines exist for nbship's CHANGELOG.md, the fleet's only
   # non-notebook page.
   render:
     - "*.ipynb"
@@ -121,7 +121,7 @@ website:
         - text: "C# Docs"
           href: https://bthek1.github.io/CSharp_Docs/
         - text: "Nbdev Automation"
-          href: https://bthek1.github.io/nbdevAuto/
+          href: https://bthek1.github.io/nbship/
         - text: "ROS2 Docs"
           href: https://bthek1.github.io/ROS2_Docs/
 
